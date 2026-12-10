@@ -61,8 +61,8 @@ There are **no third-party packages**.
 
 ```bash
 # 1. Get the code
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/ColumbinaSnowy/algolab.git
+cd algolab
 
 # 2. Run the app
 python main.py          # on macOS/Linux you may need: python3 main.py
