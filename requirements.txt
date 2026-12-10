@@ -1,0 +1,2 @@
+# AlgoLab uses only the Python standard library (tkinter is bundled with Python).
+# No packages need to be installed. Python 3.8+ is required.
