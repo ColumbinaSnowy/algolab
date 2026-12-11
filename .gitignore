@@ -5,3 +5,7 @@ venv/
 .idea/
 .vscode/
 .DS_Store
+
+# Local video drafts (final version lives in docs/demo.mp4)
+/*.mp4
+/*.srt
