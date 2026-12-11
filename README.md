@@ -176,4 +176,4 @@ Dijkstra/A*), dataclasses, classes and inheritance (Tkinter widgets), callbacks/
   you can play with, not just watch.
 - **Going further on my own.** Building on what I learned in this course, I also developed a
   Monte Carlo method to improve the playing strength of a card-game AI, and published it as an
-  open-source project on GitHub.
+  open-source project on GitHub: [ColumbinaSnowy/Guandan](https://github.com/ColumbinaSnowy/Guandan).
