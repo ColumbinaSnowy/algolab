@@ -1,6 +1,9 @@
 # AlgoLab: Interactive Algorithm Simulator
 
-> 🎬 **Demo video (69 s, with captions):** [docs/demo.mp4](docs/demo.mp4). Click the link, then press play on the GitHub file page.
+> 🎬 **Demo video (69 s, with captions):** https://www.youtube.com/watch?v=nL8fPQqSQ-A
+> (Backup copy in this repository: [docs/demo.mp4](docs/demo.mp4))
+
+[![AlgoLab demo video - click to watch on YouTube](https://img.youtube.com/vi/nL8fPQqSQ-A/hqdefault.jpg)](https://www.youtube.com/watch?v=nL8fPQqSQ-A)
 
 AlgoLab is a desktop app for watching algorithms work **one step at a time**.
 It has three simulators:
