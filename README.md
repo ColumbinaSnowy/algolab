@@ -145,18 +145,17 @@ Dijkstra/A*), dataclasses, classes and inheritance (Tkinter widgets), callbacks/
 
 ## 📚 Lessons Learned
 
-- **Generators are a natural fit for step-by-step simulation.** At first I thought about
-  recording every step into a big list. Using `yield` let me pause an algorithm anywhere and resume it later,
-  which made Step, Play and instant benchmarks share the same code.
-- **Never block the GUI thread.** A `time.sleep()` inside a loop freezes Tkinter. Scheduling work with
-  `after()` and processing a *batch* of events per tick gave smooth animation at every speed.
-- **Separate logic from presentation.** Keeping the `algorithms/` package free of GUI code meant
-  I could write unit tests for it, and the tests caught bugs before I ever saw them on screen.
-- **Big-O becomes real when you see it.** Watching Bubble sort take 3× the steps of Quick sort, or
-  Binary search finish in 6 checks where Linear search needs 60, taught me more than the formulas did.
-- **Choosing the right data structure matters:** a queue gives BFS, a stack gives DFS, and a priority
-  queue gives Dijkstra/A*. The search loop is almost the same; only the data structure changes.
-- **High-DPI screens and fonts** need to be handled explicitly in Tkinter for the app to look sharp on modern laptops.
+- **Backtracking finally made sense to me.** Before this project, backtracking was the algorithm I
+  understood least. Building the maze generator made it concrete: the "digger" moves forward
+  while there are unvisited cells, and when it reaches a dead end it *backs up* to the last cell
+  that still has options. Watching that happen step by step taught me more than reading the
+  N-Queens code did.
+- **Graph algorithms: BFS, DFS, Dijkstra and A\*.** I learned these through this project. Seeing
+  them run on the same grid showed me how they differ: BFS spreads out evenly, Dijkstra takes
+  cost (the mud cells) into account, and A\* uses a distance estimate to head toward the goal,
+  so it finds the same cheapest path while exploring far fewer cells.
+- **Using GitHub to host code.** Through this course I learned to use a GitHub repository to
+  manage and share my code, including commits, pushing and writing a README.
 
 ## 🔭 Opportunities (future work)
 
@@ -169,11 +168,12 @@ Dijkstra/A*), dataclasses, classes and inheritance (Tkinter widgets), callbacks/
 
 ## 🏆 Wins
 
-- **Race mode and live path-finding** are my favorite features. They make comparisons between
-  algorithms immediate and easy to see.
-- One **generator-based architecture** supports animation, stepping, benchmarking and live mode
-  for **16 algorithms plus a maze generator**.
-- The **maze generator reuses the backtracking idea** from the N-Queens lesson, connecting this project
-  to what we learned in class.
-- A **unit test suite** that checks correctness (e.g. Dijkstra and A* always agree on the cheapest cost).
-- A polished, consistent UI with color legends, explanations and no external dependencies.
+- **The maze generator is the part I am most proud of.** Instead of drawing a maze by hand, I let
+  an algorithm (recursive backtracking) generate a random maze, and then run the path-finding
+  algorithms on top of it.
+- **Live mode on top of the maze.** After a search finishes, I can drag the goal through the
+  maze and the shortest path is recalculated instantly. It turns the simulator into something
+  you can play with, not just watch.
+- **Going further on my own.** Building on what I learned in this course, I also developed a
+  Monte Carlo method to improve the playing strength of a card-game AI, and published it as an
+  open-source project on GitHub.
